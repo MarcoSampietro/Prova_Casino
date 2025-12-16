@@ -1,0 +1,15 @@
+<div class="container">
+  <h2>Login</h2>
+
+  <div *ngIf="errorMessage" class="error">{{ errorMessage }}</div>
+
+  <label for="email">Email</label>
+  <input type="email" id="email" [(ngModel)]="email" name="email" placeholder="prova@prova.it">
+
+  <label for="password">Password</label>
+  <input type="password" id="password" [(ngModel)]="password" name="password" placeholder="........">
+
+  <button (click)="onLogin()">Accedi</button>
+
+  <p>Non hai un account? <a routerLink="/register">Registrati</a></p>
+</div>
